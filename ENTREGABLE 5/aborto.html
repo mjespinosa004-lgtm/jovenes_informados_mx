@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jóvenes Informados MX - ABORTO:INFORMACIÓN SIN TABÚES </title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <!-- CSS Personalizado -->
+    <link rel="stylesheet" href="CSS/aborto.css">
+</head>
+<body>
+    <!-- Barra de Navegación -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-heart-fill text-primary"></i>
+                Jóvenes Informados MX
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="temasDropdown" role="button" data-bs-toggle="dropdown">
+                            Temas
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="salud-fisica-mental.html">I. Ciencia, Salud y Métodos Seguros</a></li>
+                            <li><a class="dropdown-item" href="prevencion-adicciones.html">II. El Impacto Psicológico y Emocional</a></li>
+                            <li><a class="dropdown-item" href="salud-sexual.html">III. Justicia Reproductiva e Interseccionalidad</a></li>
+                            <li><a class="dropdown-item" href="bienestar-integral.html">IV. Perspectiva Histórica y Jurídica</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="recursos.html">Recursos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección Hero -->
+    <header class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb">
+                            <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+                            <li class="breadcrumb-item"><a href="#" id="categoria-breadcrumb">Categoría</a></li>
+                            <li class="breadcrumb-item active" aria-current="page" id="tema-breadcrumb">Tema</li>
+                        </ol>
+                    </nav>
+                    <h1 id="titulo-tema">ABORTO:INFORMACIÓN SIN TABÚES </h1>
+                    <p class="lead" id="descripcion-tema">El propósito de esta página es informar a los jovenes de México acera del aborto y con información clara y transparente</p>
+                    <button class="btn btn-light btn-lg mt-3" data-bs-toggle="modal" data-bs-target="#infoModal">
+                        <i class="bi bi-info-circle"></i> Información Importante
+                    </button>
+                </div>
+                <div class="col-lg-4 text-center">
+                    <div class="hero-icon">
+                        <i class="bi bi-heart-pulse"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main class="container my-5">
+        <div class="row">
+            <!-- Columna de Contenido Principal -->
+            <div class="col-lg-8">
+                <!-- Introducción -->
+                <section class="card mb-4">
+                    <div class="card-body">
+                        <h2 class="card-title">Introducción</h2>
+                        <p id="introduccion-contenido">El aborto es un procedimiento médico esencial y un punto central en el debate global de la salud pública, la justicia social y los derechos humanos.</p>
+                        
+                        <!-- Componente Bootstrap: Tooltip -->
+                        <button type="button" class="btn btn-outline-primary btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" title="HRW aborda el aborto no como una cuestión moral o política, sino como una obligación de derechos humanos por parte del Estado.">
+                            <i class="bi bi-question-circle"></i> Información adicional
+                        </button>
+                    </div>
+                </section>
+
+                <!-- Sección de Información -->
+                <section class="card mb-4">
+                    <div class="card-body">
+                        <h2 class="card-title">Información Clave</h2>
+                        
+                        <!-- Componente Bootstrap: Acordeón -->
+                        <div class="accordion" id="infoAccordion">
+                            <div class="accordion-item">
+                                <h3 class="accordion-header">
+                                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                                        Ciencia, Salud y Métodos Seguros
+                                    </button>
+                                </h3>
+                                <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#infoAccordion">
+                                    <div class="accordion-body">
+                                        <p>El aborto es una intervención de salud esencial y segura cuando se realiza bajo métodos validados por la OMS, como el procedimiento quirúrgico de AMEU o el altamente eficaz aborto con medicamentos (AM). Este último, que utiliza la combinación de Mifepristona y Misoprostol con una efectividad superior al 95% en el primer trimestre, es significativamente más seguro que el parto a término o cualquier aborto clandestino, según confirman organizaciones como el Center for Reproductive Rights e IPAS. De hecho, el AM facilita la autogestión segura en entornos de acceso limitado, aunque esta práctica a menudo es criminalizada o enfrenta barreras regulatorias innecesarias que impiden su disponibilidad plena.</p>
+                                        
+                                        <!-- Componente Bootstrap: Popover -->
+                                        <button type="button" class="btn btn-info btn-sm" data-bs-toggle="popover" data-bs-title="El Aborto y el Estrés." data-bs-content="El aborto se percibe como un evento que genera estrés, pero las investigaciones a menudo confunden el estrés situacional(por la decisión, el acceso y el estigma) con una patología inherente al procedimiento. De hecho, para la mayoría, la interrupción del embarazo alivia la percepción de estrés asociado a un embarazo no deseado.">
+                                            <i class="bi bi-lightbulb"></i> Dato importante
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h3 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                                        El Impacto Psicológico y Emocional
+                                    </button>
+                                </h3>
+                                <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#infoAccordion">
+                                    <div class="accordion-body">
+                                        La noción de un "síndrome post-aborto" generalizado como trastorno psiquiátrico carece de respaldo en la evidencia científica longitudinal, la cual demuestra que la emoción más frecuente reportada por el 97% de las personas es el alivio, manteniendo la certeza de haber tomado la decisión correcta años después. La investigación concluye que no hay un vínculo causal significativo entre un aborto seguro y el desarrollo de trastornos psicológicos graves (como TEPT o depresión). Cualquier malestar psicológico que se presente está, en cambio, fuertemente asociado a factores contextuales como el estigma social, el miedo a la persecución legal, la falta de apoyo, o la presencia de una salud mental preexistente, y no al procedimiento en sí, que para la mayoría, en realidad, alivia el estrés asociado al embarazo no deseado.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h3 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+                                        Justicia Reproductiva e Interseccionalidad
+                                    </button>
+                                </h3>
+                                <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#infoAccordion">
+                                    <div class="accordion-body">
+                                        La restricción del aborto es fundamentalmente un problema de justicia social y derechos humanos porque criminaliza la autonomía y afecta desproporcionadamente a mujeres pobres, jóvenes y a aquellas sujetas a opresiones interseccionales, forzándolas al mercado clandestino e inseguro. Ante esto, la Suprema Corte de Justicia de la Nación (SCJN) de México ha respondido con fallos históricos (2021 y 2023) que despenalizan el aborto a nivel federal, reconociéndolo como un derecho ligado a la dignidad, la salud y la igualdad, y obligando al Estado a garantizar el acceso. Sin embargo, pese a estos avances jurisprudenciales, organizaciones como Human Rights Watch (HRW) documentan que persisten obstáculos institucionales graves (como negación de servicios y burocracia arbitraria) que impiden el acceso efectivo, exigiendo a los gobiernos eliminar por completo la criminalización y asegurar que el derecho a decidir se traduzca en servicios reales sin discriminación.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Estadísticas o Datos -->
+                <section class="card mb-4">
+                    <div class="card-body">
+                        <h2 class="card-title">Organización Mundial de la Salud (OMS): Datos y Cifras </h2>
+                        
+                        <!-- Componente Bootstrap: Cards -->
+                        <div class="row">
+                            <div class="col-md-4 mb-3">
+                                <div class="card text-center h-100">
+                                    <div class="card-body">
+                                        <h3 class="display-6 text-primary">61% terminan en aborto inducido.</h3>
+                                        <p class="card-text">121 millones de embarazos son no planeados cada año. </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <div class="card text-center h-100">
+                                    <div class="card-body">
+                                        <h3 class="display-6 text-success">45%</h3>
+                                        <p class="card-text">De todos los abortos son inseguros.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <div class="card text-center h-100">
+                                    <div class="card-body">
+                                        <h3 class="display-6 text-warning">97% </h3>
+                                        <p class="card-text">De estos abortos inseguros se practican en países en desarrollo o con restricciones legales severas.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Recursos y Ayuda -->
+                <section class="card mb-4">
+                    <div class="card-body">
+                        <h2 class="card-title">Recursos de Ayuda</h2>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item">
+                                <i class="bi bi-telephone text-primary me-2"></i>
+                                Línea de ayuda: <strong>555-123-4567</strong>
+                            </li>
+                            <li class="list-group-item">
+                                <i class="bi bi-globe text-primary me-2"></i>
+                                Sitio web: <a href="#">www.recursodeayuda.org</a>
+                            </li>
+                            <li class="list-group-item">
+                                <i class="bi bi-geo-alt text-primary me-2"></i>
+                                Centros de apoyo en tu localidad
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Barra Lateral -->
+            <div class="col-lg-4">
+                <!-- Tarjeta de Información Rápida -->
+                <div class="card mb-4">
+                    <div class="card-header bg-primary text-white">
+                        <h5 class="mb-0"><i class="bi bi-lightning-charge"></i> Datos Rápidos</h5>
+                    </div>
+                    <div class="card-body">
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><i class="bi bi-check-circle text-success me-2"></i> Información verificada</li>
+                            <li class="mb-2"><i class="bi bi-shield-check text-info me-2"></i> Fuentes confiables</li>
+                            <li class="mb-2"><i class="bi bi-chat-heart text-danger me-2"></i> Enfoque empático</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Enlaces a Otros Temas -->
+                <div class="card mb-4">
+                    <div class="card-header bg-secondary text-white">
+                        <h5 class="mb-0"><i class="bi bi-link-45deg"></i> Temas Relacionados</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="list-group list-group-flush">
+                            <a href="#" class="list-group-item list-group-item-action">MÉTODOS ANTICONCEPTIVOS</a>
+                            <a href="#" class="list-group-item list-group-item-action">SALUD SEXUAL</a>
+                            <a href="#" class="list-group-item list-group-item-action">ACOSO SEXUAL</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Llamada a la Acción -->
+                <div class="card mb-4">
+                    <div class="card-body text-center">
+                        <h5>¿Necesitas ayuda?</h5>
+                        <p>No dudes en buscar apoyo profesional</p>
+                        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#contactModal">
+                            Contactar Especialista
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Pie de Página -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Jóvenes Informados MX</h5>
+                    <p>Información confiable para jóvenes sobre temas de conciencia social.</p>
+                </div>
+                <div class="col-md-3">
+                    <h5>Enlaces</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white-50">Inicio</a></li>
+                        <li><a href="recursos.html" class="text-white-50">Recursos</a></li>
+                        <li><a href="contacto.html" class="text-white-50">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>Legal</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white-50">Privacidad</a></li>
+                        <li><a href="#" class="text-white-50">Términos</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p>&copy; 2023 Jóvenes Informados MX. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal de Información Importante -->
+    <div class="modal fade" id="infoModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Información Importante</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Este sitio proporciona información con fines educativos. Si necesitas ayuda profesional, contacta a un especialista.</p>
+                    <p>La información presentada está basada en fuentes confiables y actualizadas.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Contacto -->
+    <div class="modal fade" id="contactModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Contactar Especialista</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="nombre" class="form-label">Nombre</label>
+                            <input type="text" class="form-control" id="nombre" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="mensaje" class="form-label">Mensaje</label>
+                            <textarea class="form-control" id="mensaje" rows="3" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Enviar</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Área para Toast (aparecerá en la esquina inferior derecha) -->
+    <div aria-live="polite" aria-atomic="true" class="position-relative">
+        <div class="toast-container position-fixed bottom-0 end-0 p-3">
+            <!-- Los toasts se agregarán aquí dinámicamente -->
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- JavaScript Personalizado -->
+    <script src="JS/aborto.js"></script>
+</body>
+</html>
